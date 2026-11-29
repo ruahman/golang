@@ -24,7 +24,7 @@ func Hello(name string, language string) string {
 	return prefix + name
 }
 
-// test signing
+// test signing more test
 func HelloWorld() {
 	fmt.Println("Hello from Go")
 	fmt.Println("Bye")
