@@ -4,6 +4,7 @@ import "fmt"
 
 func Run() {
 	fmt.Println("----- arrays -----")
+
 	// array has a fixed length,
 	// they are always given a specific length
 	// you specify size in creation.
